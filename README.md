@@ -1,0 +1,1 @@
+# trial-apps-sdk
